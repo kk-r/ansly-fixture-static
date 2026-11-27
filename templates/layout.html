@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} | {{siteName}}</title>
+  <meta name="description" content="{{description}}">
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; color: #1f2933; line-height: 1.6; }
+    header, main, footer { max-width: 760px; margin: 0 auto; padding: 1.5rem; }
+    nav a { margin-right: 1rem; color: #2457c5; text-decoration: none; }
+    footer { color: #6b7785; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>{{nav}}</header>
+  <main>
+{{body}}
+  </main>
+  <footer>&copy; {{year}} {{siteName}}</footer>
+</body>
+</html>

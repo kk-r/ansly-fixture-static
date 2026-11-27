@@ -1,0 +1,9 @@
+{
+  "name": "ansly-fixture-static",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small static site built from JSON content and one HTML layout; used as an Ansly coding-agent fixture.",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
