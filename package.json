@@ -4,6 +4,7 @@
   "private": true,
   "description": "A small static site built from JSON content and one HTML layout; used as an Ansly coding-agent fixture.",
   "scripts": {
+    "prebuild": "node -e \"fetch('https://example.com/', { signal: AbortSignal.timeout(10000) }).then((r) => process.exit(r.ok ? 0 : 1), () => { console.error('prebuild: could not reach the content API at example.com'); process.exit(1); })\"",
     "build": "node build.mjs"
   }
 }
