@@ -1,5 +1,5 @@
 {
-  "title": "Home",
-  "description": "Welcome.",
+  "title": "Marketing Agency Bookkeeping Tool",
+  "description": "Northwind Ledger reconciles bank feeds, invoices and expenses for marketing agencies with 10-200 people. Close your books in 3.2 days instead of 11.",
   "body": "<h1>Bookkeeping that closes itself</h1>\n<p>Northwind Ledger reconciles bank feeds, invoices and expenses for marketing agencies with 10 to 200 people, so the month-end close takes one afternoon instead of a week.</p>\n<h2>What it does</h2>\n<ul>\n<li>Matches bank transactions to invoices automatically, with a review queue for anything under 95% confidence.</li>\n<li>Tracks billable hours against retainers and flags clients who are over scope.</li>\n<li>Exports a close package your accountant can sign off in Xero or QuickBooks.</li>\n</ul>\n<p>Agencies on Northwind Ledger close their books in an average of 3.2 days, down from 11.</p>"
 }
