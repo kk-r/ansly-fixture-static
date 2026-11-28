@@ -23,7 +23,7 @@ for (const file of pages) {
   const html = render(layout, {
     siteName: site.name,
     lang: site.lang,
-    pageTitle: page.metaTitle ?? `${page.title} | ${site.name}`,
+    title: page.title,
     description: page.description,
     nav,
     body: page.body,
